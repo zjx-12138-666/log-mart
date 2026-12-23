@@ -10,6 +10,12 @@
 
 > Local 模式可真实运行并验证计算逻辑；HDFS/Hive/HBase 集群配置单独提供。性能数字均为单机实测，不冒充分布式集群结果。
 
+## 项目效果图
+
+![LogMart 数仓架构、实测指标与热文榜效果图](docs/images/logmart-effect.png)
+
+> 效果图为基于真实 Local 实测数据绘制的项目可视化，不是分布式集群截图。
+
 ## 技术栈
 
 **PySpark 3.5 / Hadoop HDFS / Hive / HBase / Parquet + Zstd / Airflow / SQLite / pytest**
