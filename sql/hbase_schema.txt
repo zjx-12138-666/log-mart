@@ -1,0 +1,7 @@
+# Execute in hbase shell. d = dimensions, m = metrics.
+create 'logmart:ads_hot_article', {NAME => 'd', VERSIONS => 1}, {NAME => 'm', VERSIONS => 1}
+
+# Row-key contract used by src/logmart/storage/hbase_sink.py:
+# dt#article_id, for example: 2026-12-22#a_000001
+get 'logmart:ads_hot_article', '2026-12-22#a_000001'
+scan 'logmart:ads_hot_article', {STARTROW => '2026-12-22#', STOPROW => '2026-12-22$', LIMIT => 20}
